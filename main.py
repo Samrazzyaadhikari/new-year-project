@@ -1,2 +1,2 @@
 print("hello")
-print("i am  a student")
+print("i a student")
